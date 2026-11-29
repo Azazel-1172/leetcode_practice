@@ -1,0 +1,29 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "2076",
+  "date": "2026-11-29",
+  "slug": "process-restricted-friend-requests",
+  "title": "Process Restricted Friend Requests",
+  "difficulty": "Hard",
+  "topicTagsEn": [
+    "Union-Find",
+    "Graph Theory"
+  ],
+  "url": "https://leetcode.com/problems/process-restricted-friend-requests/",
+  "urlCn": "https://leetcode.cn/problems/process-restricted-friend-requests/",
+  "branch": "daily/2026-11-29-process-restricted-friend-requests",
+  "titleZh": "处理含限制条件的好友请求",
+  "topicTags": [
+    "并查集",
+    "图"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}

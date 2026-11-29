@@ -35,10 +35,11 @@ python3 lcdaily.py notify --site-url <網址>     # 推播最新一題（ntfy / 
 <!-- LCDAILY:BEGIN -->
 ## 📅 每日挑戰總覽
 
-共 **58** 題　|　已解 **2** 題　|　最後更新：2026-11-28
+共 **59** 題　|　已解 **2** 題　|　最後更新：2026-11-29
 
 | 日期 | # | 題目 | 難度 | 狀態 | 標籤 | 連結 |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | 2076 | [处理含限制条件的好友请求](daily/2026-11-29-process-restricted-friend-requests/README.md) | 困難 | ⬜ 未解 | `并查集`、`图` | [LC](https://leetcode.com/problems/process-restricted-friend-requests/) |
 | 2026-11-28 | 3947 | [购买最多物品数目 II](daily/2026-11-28-maximum-number-of-items-from-sale-ii/README.md) | 中等 | ⬜ 未解 | `贪心`、`数组`、`排序`、`堆（优先队列）` | [LC](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) |
 | 2026-11-27 | 3946 | [购买最多物品数目 I](daily/2026-11-27-maximum-number-of-items-from-sale-i/README.md) | 中等 | ⬜ 未解 | `贪心`、`数组`、`动态规划` | [LC](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) |
 | 2026-11-26 | 3360 | [移除石头游戏](daily/2026-11-26-stone-removal-game/README.md) | 簡單 | ⬜ 未解 | `数学`、`模拟` | [LC](https://leetcode.com/problems/stone-removal-game/) |
@@ -109,6 +110,7 @@ python3 lcdaily.py notify --site-url <網址>     # 推播最新一題（ntfy / 
 - **动态规划** (7)：[购买最多物品数目 I](daily/2026-11-27-maximum-number-of-items-from-sale-i/README.md), [修改数组后最大化数组中的连续元素数目](daily/2026-11-20-maximize-consecutive-elements-in-an-array-after-modification/README.md), [得到 K 个半回文串的最少修改次数](daily/2026-11-17-minimum-changes-to-make-k-semi-palindromes/README.md), [和为奇数的子数组数目](daily/2026-11-15-number-of-sub-arrays-with-odd-sum/README.md), [统计镜子反射路径数目](daily/2026-10-31-twisted-mirror-path-count/README.md), [网格图中最小异或路径](daily/2026-10-28-minimum-xor-path-in-a-grid/README.md), [将子数组重新排序得到同一个二叉搜索树的方案数](daily/2026-10-18-number-of-ways-to-reorder-array-to-get-same-bst/README.md)
 - **二分查找** (5)：[最短唯一子数组](daily/2026-11-25-smallest-unique-subarray/README.md), [两个数组间的距离值](daily/2026-11-05-find-the-distance-value-between-two-arrays/README.md), [找出数组排序后的目标下标](daily/2026-10-19-find-target-indices-after-sorting-array/README.md), [最小差值平方和](daily/2026-10-10-minimum-sum-of-squared-difference/README.md), [将 x 减到 0 的最小操作数](daily/2026-09-23-minimum-operations-to-reduce-x-to-zero/README.md)
 - **堆（优先队列）** (5)：[购买最多物品数目 II](daily/2026-11-28-maximum-number-of-items-from-sale-ii/README.md), [找到处理最多请求的服务器](daily/2026-11-09-find-servers-that-handled-most-number-of-requests/README.md), [使用服务器处理任务](daily/2026-11-07-process-tasks-using-servers/README.md), [最多 K 个连续相同字符的最短路径](daily/2026-10-30-shortest-path-with-at-most-k-consecutive-identical-characters/README.md), [最小差值平方和](daily/2026-10-10-minimum-sum-of-squared-difference/README.md)
+- **并查集** (5)：[处理含限制条件的好友请求](daily/2026-11-29-process-restricted-friend-requests/README.md), [统计参与通信的服务器](daily/2026-11-08-count-servers-that-communicate/README.md), [总价值可以被 K 整除的岛屿数目](daily/2026-10-26-count-islands-with-total-value-divisible-by-k/README.md), [统计封闭岛屿的数目](daily/2026-10-25-number-of-closed-islands/README.md), [将子数组重新排序得到同一个二叉搜索树的方案数](daily/2026-10-18-number-of-ways-to-reorder-array-to-get-same-bst/README.md)
 - **栈** (5)：[统计 K 次操作以内得到非递减子数组的数目](daily/2026-11-13-count-non-decreasing-subarrays-after-k-operations/README.md), [平衡括号字符串的最少插入次数](daily/2026-10-09-minimum-insertions-to-balance-a-parentheses-string/README.md), [删除最外层的括号](daily/2026-10-08-remove-outermost-parentheses/README.md), [使括号有效的最少添加](daily/2026-10-06-minimum-add-to-make-parentheses-valid/README.md), [括号的分数](daily/2026-10-05-score-of-parentheses/README.md)
 - **深度优先搜索** (5)：[修改后子树的大小](daily/2026-11-21-find-subtree-sizes-after-changes/README.md), [统计参与通信的服务器](daily/2026-11-08-count-servers-that-communicate/README.md), [查询树上回文路径](daily/2026-10-29-palindromic-path-queries-in-a-tree/README.md), [总价值可以被 K 整除的岛屿数目](daily/2026-10-26-count-islands-with-total-value-divisible-by-k/README.md), [统计封闭岛屿的数目](daily/2026-10-25-number-of-closed-islands/README.md)
 - **滑动窗口** (5)：[最长乘积等价子数组](daily/2026-11-24-maximum-subarray-with-equal-products/README.md), [最小正和子数组](daily/2026-11-14-minimum-positive-sum-subarray/README.md), [统计 K 次操作以内得到非递减子数组的数目](daily/2026-11-13-count-non-decreasing-subarrays-after-k-operations/README.md), [统计没有收到请求的服务器数目](daily/2026-11-06-count-zero-request-servers/README.md), [将 x 减到 0 的最小操作数](daily/2026-09-23-minimum-operations-to-reduce-x-to-zero/README.md)
@@ -117,7 +119,6 @@ python3 lcdaily.py notify --site-url <網址>     # 推播最新一題（ntfy / 
 - **Bracket Sequences** (4)：[平衡括号字符串的最少插入次数](daily/2026-10-09-minimum-insertions-to-balance-a-parentheses-string/README.md), [删除最外层的括号](daily/2026-10-08-remove-outermost-parentheses/README.md), [使括号有效的最少添加](daily/2026-10-06-minimum-add-to-make-parentheses-valid/README.md), [括号的分数](daily/2026-10-05-score-of-parentheses/README.md)
 - **位运算** (4)：[查询树上回文路径](daily/2026-10-29-palindromic-path-queries-in-a-tree/README.md), [网格图中最小异或路径](daily/2026-10-28-minimum-xor-path-in-a-grid/README.md), [排序排列](daily/2026-10-23-maximum-k-to-sort-a-permutation/README.md), [对数组执行操作使平方和最大](daily/2026-10-12-apply-operations-on-array-to-maximize-sum-of-squares/README.md)
 - **前缀和** (4)：[最后 K 个数的乘积](daily/2026-11-23-product-of-the-last-k-numbers/README.md), [和为奇数的子数组数目](daily/2026-11-15-number-of-sub-arrays-with-odd-sum/README.md), [最小正和子数组](daily/2026-11-14-minimum-positive-sum-subarray/README.md), [将 x 减到 0 的最小操作数](daily/2026-09-23-minimum-operations-to-reduce-x-to-zero/README.md)
-- **并查集** (4)：[统计参与通信的服务器](daily/2026-11-08-count-servers-that-communicate/README.md), [总价值可以被 K 整除的岛屿数目](daily/2026-10-26-count-islands-with-total-value-divisible-by-k/README.md), [统计封闭岛屿的数目](daily/2026-10-25-number-of-closed-islands/README.md), [将子数组重新排序得到同一个二叉搜索树的方案数](daily/2026-10-18-number-of-ways-to-reorder-array-to-get-same-bst/README.md)
 - **广度优先搜索** (3)：[统计参与通信的服务器](daily/2026-11-08-count-servers-that-communicate/README.md), [总价值可以被 K 整除的岛屿数目](daily/2026-10-26-count-islands-with-total-value-divisible-by-k/README.md), [统计封闭岛屿的数目](daily/2026-10-25-number-of-closed-islands/README.md)
 - **枚举** (3)：[最长乘积等价子数组](daily/2026-11-24-maximum-subarray-with-equal-products/README.md), [可排序整数求和](daily/2026-10-20-sum-of-sortable-integers/README.md), [特殊元素平方和](daily/2026-10-11-sum-of-squares-of-special-elements/README.md)
 - **树** (3)：[修改后子树的大小](daily/2026-11-21-find-subtree-sizes-after-changes/README.md), [查询树上回文路径](daily/2026-10-29-palindromic-path-queries-in-a-tree/README.md), [将子数组重新排序得到同一个二叉搜索树的方案数](daily/2026-10-18-number-of-ways-to-reorder-array-to-get-same-bst/README.md)
@@ -128,6 +129,7 @@ python3 lcdaily.py notify --site-url <網址>     # 推播最新一題（ntfy / 
 - **分治** (2)：[查询树上回文路径](daily/2026-10-29-palindromic-path-queries-in-a-tree/README.md), [将子数组重新排序得到同一个二叉搜索树的方案数](daily/2026-10-18-number-of-ways-to-reorder-array-to-get-same-bst/README.md)
 - **双指针** (2)：[得到 K 个半回文串的最少修改次数](daily/2026-11-17-minimum-changes-to-make-k-semi-palindromes/README.md), [两个数组间的距离值](daily/2026-11-05-find-the-distance-value-between-two-arrays/README.md)
 - **取餘數** (2)：[求出数组的 X 值 II](daily/2026-09-22-find-x-value-of-array-ii/README.md), [求陣列的 X 值 I](daily/2026-09-21-find-x-value-of-array-i/README.md)
+- **图** (2)：[处理含限制条件的好友请求](daily/2026-11-29-process-restricted-friend-requests/README.md), [最多 K 个连续相同字符的最短路径](daily/2026-10-30-shortest-path-with-at-most-k-consecutive-identical-characters/README.md)
 - **Fermat's Little Theorem** (1)：[将子数组重新排序得到同一个二叉搜索树的方案数](daily/2026-10-18-number-of-ways-to-reorder-array-to-get-same-bst/README.md)
 - **Hash Table** (1)：[Minimum Operations to Make Elements Within K Subarrays Equal](daily/2026-11-04-minimum-operations-to-make-elements-within-k-subarrays-equal/README.md)
 - **Heap (Priority Queue)** (1)：[Minimum Operations to Make Elements Within K Subarrays Equal](daily/2026-11-04-minimum-operations-to-make-elements-within-k-subarrays-equal/README.md)
@@ -143,7 +145,6 @@ python3 lcdaily.py notify --site-url <網址>     # 推播最新一題（ntfy / 
 - **后缀数组** (1)：[最短唯一子数组](daily/2026-11-25-smallest-unique-subarray/README.md)
 - **哈希函数** (1)：[最短唯一子数组](daily/2026-11-25-smallest-unique-subarray/README.md)
 - **單點修改** (1)：[求出数组的 X 值 II](daily/2026-09-22-find-x-value-of-array-ii/README.md)
-- **图** (1)：[最多 K 个连续相同字符的最短路径](daily/2026-10-30-shortest-path-with-at-most-k-consecutive-identical-characters/README.md)
 - **数据流** (1)：[最后 K 个数的乘积](daily/2026-11-23-product-of-the-last-k-numbers/README.md)
 - **数论** (1)：[最长乘积等价子数组](daily/2026-11-24-maximum-subarray-with-equal-products/README.md)
 - **數學** (1)：[求陣列的 X 值 I](daily/2026-09-21-find-x-value-of-array-i/README.md)
