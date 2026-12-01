@@ -1,0 +1,41 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "1201",
+  "date": "2026-12-01",
+  "slug": "ugly-number-iii",
+  "title": "Ugly Number III",
+  "difficulty": "Medium",
+  "topicTagsEn": [
+    "Math",
+    "Binary Search",
+    "Combinatorics",
+    "Number Theory",
+    "Least Common Multiple",
+    "Euclidean Algorithm",
+    "Greatest Common Divisor",
+    "Inclusion-Exclusion Principle"
+  ],
+  "url": "https://leetcode.com/problems/ugly-number-iii/",
+  "urlCn": "https://leetcode.cn/problems/ugly-number-iii/",
+  "branch": "daily/2026-12-01-ugly-number-iii",
+  "titleZh": "丑数 III",
+  "topicTags": [
+    "数学",
+    "二分查找",
+    "组合数学",
+    "Number Theory",
+    "数论",
+    "Euclidean Algorithm",
+    "Greatest Common Divisor",
+    "Inclusion-Exclusion Principle"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
