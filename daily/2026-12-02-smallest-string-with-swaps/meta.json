@@ -1,0 +1,39 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "1202",
+  "date": "2026-12-02",
+  "slug": "smallest-string-with-swaps",
+  "title": "Smallest String With Swaps",
+  "difficulty": "Medium",
+  "topicTagsEn": [
+    "Array",
+    "Hash Table",
+    "String",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Union-Find",
+    "Sorting"
+  ],
+  "url": "https://leetcode.com/problems/smallest-string-with-swaps/",
+  "urlCn": "https://leetcode.cn/problems/smallest-string-with-swaps/",
+  "branch": "daily/2026-12-02-smallest-string-with-swaps",
+  "titleZh": "交换字符串中的元素",
+  "topicTags": [
+    "深度优先搜索",
+    "广度优先搜索",
+    "并查集",
+    "数组",
+    "哈希表",
+    "字符串",
+    "排序"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
