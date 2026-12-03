@@ -1,0 +1,35 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "1203",
+  "date": "2026-12-03",
+  "slug": "sort-items-by-groups-respecting-dependencies",
+  "title": "Sort Items by Groups Respecting Dependencies",
+  "difficulty": "Hard",
+  "topicTagsEn": [
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Graph Theory",
+    "Topological Sort",
+    "Directed Acyclic Graph"
+  ],
+  "url": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/",
+  "urlCn": "https://leetcode.cn/problems/sort-items-by-groups-respecting-dependencies/",
+  "branch": "daily/2026-12-03-sort-items-by-groups-respecting-dependencies",
+  "titleZh": "项目管理",
+  "topicTags": [
+    "深度优先搜索",
+    "广度优先搜索",
+    "图",
+    "拓扑排序",
+    "Directed Acyclic Graph"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
