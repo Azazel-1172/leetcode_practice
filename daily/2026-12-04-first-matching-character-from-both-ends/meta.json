@@ -1,0 +1,29 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "3884",
+  "date": "2026-12-04",
+  "slug": "first-matching-character-from-both-ends",
+  "title": "First Matching Character From Both Ends",
+  "difficulty": "Easy",
+  "topicTagsEn": [
+    "Two Pointers",
+    "String"
+  ],
+  "url": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+  "urlCn": "https://leetcode.cn/problems/first-matching-character-from-both-ends/",
+  "branch": "daily/2026-12-04-first-matching-character-from-both-ends",
+  "titleZh": "双端字符匹配",
+  "topicTags": [
+    "双指针",
+    "字符串"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
