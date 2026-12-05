@@ -1,0 +1,31 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "3561",
+  "date": "2026-12-05",
+  "slug": "resulting-string-after-adjacent-removals",
+  "title": "Resulting String After Adjacent Removals",
+  "difficulty": "Medium",
+  "topicTagsEn": [
+    "String",
+    "Stack",
+    "Simulation"
+  ],
+  "url": "https://leetcode.com/problems/resulting-string-after-adjacent-removals/",
+  "urlCn": "https://leetcode.cn/problems/resulting-string-after-adjacent-removals/",
+  "branch": "daily/2026-12-05-resulting-string-after-adjacent-removals",
+  "titleZh": "移除相邻字符",
+  "topicTags": [
+    "栈",
+    "字符串",
+    "模拟"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
