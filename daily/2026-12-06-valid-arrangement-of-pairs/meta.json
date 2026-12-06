@@ -1,0 +1,37 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "2097",
+  "date": "2026-12-06",
+  "slug": "valid-arrangement-of-pairs",
+  "title": "Valid Arrangement of Pairs",
+  "difficulty": "Hard",
+  "topicTagsEn": [
+    "Array",
+    "Depth-First Search",
+    "Graph Theory",
+    "Eulerian Circuit",
+    "Eulerian Path",
+    "Semi-Eulerian Graph"
+  ],
+  "url": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
+  "urlCn": "https://leetcode.cn/problems/valid-arrangement-of-pairs/",
+  "branch": "daily/2026-12-06-valid-arrangement-of-pairs",
+  "titleZh": "合法重新排列数对",
+  "topicTags": [
+    "深度优先搜索",
+    "图",
+    "数组",
+    "Eulerian Circuit",
+    "欧拉回路",
+    "Semi-Eulerian Graph"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
