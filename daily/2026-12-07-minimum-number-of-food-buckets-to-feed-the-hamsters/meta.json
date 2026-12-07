@@ -1,0 +1,31 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "2086",
+  "date": "2026-12-07",
+  "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+  "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+  "difficulty": "Medium",
+  "topicTagsEn": [
+    "String",
+    "Dynamic Programming",
+    "Greedy"
+  ],
+  "url": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/",
+  "urlCn": "https://leetcode.cn/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/",
+  "branch": "daily/2026-12-07-minimum-number-of-food-buckets-to-feed-the-hamsters",
+  "titleZh": "喂食仓鼠的最小食物桶数",
+  "topicTags": [
+    "贪心",
+    "字符串",
+    "动态规划"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
