@@ -1,0 +1,29 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "2256",
+  "date": "2026-12-08",
+  "slug": "minimum-average-difference",
+  "title": "Minimum Average Difference",
+  "difficulty": "Medium",
+  "topicTagsEn": [
+    "Array",
+    "Prefix Sum"
+  ],
+  "url": "https://leetcode.com/problems/minimum-average-difference/",
+  "urlCn": "https://leetcode.cn/problems/minimum-average-difference/",
+  "branch": "daily/2026-12-08-minimum-average-difference",
+  "titleZh": "最小平均差",
+  "topicTags": [
+    "数组",
+    "前缀和"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
