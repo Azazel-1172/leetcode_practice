@@ -1,0 +1,31 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "2295",
+  "date": "2026-12-10",
+  "slug": "replace-elements-in-an-array",
+  "title": "Replace Elements in an Array",
+  "difficulty": "Medium",
+  "topicTagsEn": [
+    "Array",
+    "Hash Table",
+    "Simulation"
+  ],
+  "url": "https://leetcode.com/problems/replace-elements-in-an-array/",
+  "urlCn": "https://leetcode.cn/problems/replace-elements-in-an-array/",
+  "branch": "daily/2026-12-10-replace-elements-in-an-array",
+  "titleZh": "替换数组中的元素",
+  "topicTags": [
+    "数组",
+    "哈希表",
+    "模拟"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
