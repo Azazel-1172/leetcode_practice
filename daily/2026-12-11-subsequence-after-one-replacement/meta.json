@@ -1,0 +1,29 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "3983",
+  "date": "2026-12-11",
+  "slug": "subsequence-after-one-replacement",
+  "title": "Subsequence After One Replacement",
+  "difficulty": "Medium",
+  "topicTagsEn": [
+    "Two Pointers",
+    "String"
+  ],
+  "url": "https://leetcode.com/problems/subsequence-after-one-replacement/",
+  "urlCn": "https://leetcode.cn/problems/subsequence-after-one-replacement/",
+  "branch": "daily/2026-12-11-subsequence-after-one-replacement",
+  "titleZh": "一次替换后的子序列",
+  "topicTags": [
+    "双指针",
+    "字符串"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
