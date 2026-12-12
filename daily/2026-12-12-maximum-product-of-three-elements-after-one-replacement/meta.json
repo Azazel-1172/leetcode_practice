@@ -1,0 +1,33 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "3732",
+  "date": "2026-12-12",
+  "slug": "maximum-product-of-three-elements-after-one-replacement",
+  "title": "Maximum Product of Three Elements After One Replacement",
+  "difficulty": "Medium",
+  "topicTagsEn": [
+    "Array",
+    "Math",
+    "Greedy",
+    "Sorting"
+  ],
+  "url": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/",
+  "urlCn": "https://leetcode.cn/problems/maximum-product-of-three-elements-after-one-replacement/",
+  "branch": "daily/2026-12-12-maximum-product-of-three-elements-after-one-replacement",
+  "titleZh": "一次替换后的三元素最大乘积",
+  "topicTags": [
+    "贪心",
+    "数组",
+    "数学",
+    "排序"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
