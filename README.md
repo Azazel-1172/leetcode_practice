@@ -35,10 +35,11 @@ python3 lcdaily.py notify --site-url <網址>     # 推播最新一題（ntfy / 
 <!-- LCDAILY:BEGIN -->
 ## 📅 每日挑戰總覽
 
-共 **72** 題　|　已解 **2** 題　|　最後更新：2026-12-12
+共 **73** 題　|　已解 **2** 題　|　最後更新：2026-12-13
 
 | 日期 | # | 題目 | 難度 | 狀態 | 標籤 | 連結 |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | 1844 | [Replace All Digits with Characters](daily/2026-12-13-replace-all-digits-with-characters/README.md) | 簡單 | ⬜ 未解 | `String` | [LC](https://leetcode.com/problems/replace-all-digits-with-characters/) |
 | 2026-12-12 | 3732 | [一次替换后的三元素最大乘积](daily/2026-12-12-maximum-product-of-three-elements-after-one-replacement/README.md) | 中等 | ⬜ 未解 | `贪心`、`数组`、`数学`、`排序` | [LC](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) |
 | 2026-12-11 | 3983 | [一次替换后的子序列](daily/2026-12-11-subsequence-after-one-replacement/README.md) | 中等 | ⬜ 未解 | `双指针`、`字符串` | [LC](https://leetcode.com/problems/subsequence-after-one-replacement/) |
 | 2026-12-10 | 2295 | [替换数组中的元素](daily/2026-12-10-replace-elements-in-an-array/README.md) | 中等 | ⬜ 未解 | `数组`、`哈希表`、`模拟` | [LC](https://leetcode.com/problems/replace-elements-in-an-array/) |
@@ -158,6 +159,7 @@ python3 lcdaily.py notify --site-url <網址>     # 推播最新一題（ntfy / 
 - **Number Theory** (1)：[丑数 III](daily/2026-12-01-ugly-number-iii/README.md)
 - **Semi-Eulerian Graph** (1)：[合法重新排列数对](daily/2026-12-06-valid-arrangement-of-pairs/README.md)
 - **Sliding Window** (1)：[Minimum Operations to Make Elements Within K Subarrays Equal](daily/2026-11-04-minimum-operations-to-make-elements-within-k-subarrays-equal/README.md)
+- **String** (1)：[Replace All Digits with Characters](daily/2026-12-13-replace-all-digits-with-characters/README.md)
 - **二叉搜索树** (1)：[将子数组重新排序得到同一个二叉搜索树的方案数](daily/2026-10-18-number-of-ways-to-reorder-array-to-get-same-bst/README.md)
 - **二叉树** (1)：[将子数组重新排序得到同一个二叉搜索树的方案数](daily/2026-10-18-number-of-ways-to-reorder-array-to-get-same-bst/README.md)
 - **前綴積** (1)：[求出数组的 X 值 II](daily/2026-09-22-find-x-value-of-array-ii/README.md)
