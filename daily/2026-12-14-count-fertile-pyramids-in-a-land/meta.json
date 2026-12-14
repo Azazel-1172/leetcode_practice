@@ -1,0 +1,31 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "2088",
+  "date": "2026-12-14",
+  "slug": "count-fertile-pyramids-in-a-land",
+  "title": "Count Fertile Pyramids in a Land",
+  "difficulty": "Hard",
+  "topicTagsEn": [
+    "Array",
+    "Dynamic Programming",
+    "Matrix"
+  ],
+  "url": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/",
+  "urlCn": "https://leetcode.cn/problems/count-fertile-pyramids-in-a-land/",
+  "branch": "daily/2026-12-14-count-fertile-pyramids-in-a-land",
+  "titleZh": "统计农场中肥沃金字塔的数目",
+  "topicTags": [
+    "数组",
+    "动态规划",
+    "矩阵"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
