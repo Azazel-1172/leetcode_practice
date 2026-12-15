@@ -1,0 +1,33 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "1992",
+  "date": "2026-12-15",
+  "slug": "find-all-groups-of-farmland",
+  "title": "Find All Groups of Farmland",
+  "difficulty": "Medium",
+  "topicTagsEn": [
+    "Array",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Matrix"
+  ],
+  "url": "https://leetcode.com/problems/find-all-groups-of-farmland/",
+  "urlCn": "https://leetcode.cn/problems/find-all-groups-of-farmland/",
+  "branch": "daily/2026-12-15-find-all-groups-of-farmland",
+  "titleZh": "找到所有的农场组",
+  "topicTags": [
+    "深度优先搜索",
+    "广度优先搜索",
+    "数组",
+    "矩阵"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
