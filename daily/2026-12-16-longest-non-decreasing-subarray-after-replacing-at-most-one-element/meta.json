@@ -1,0 +1,29 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "3738",
+  "date": "2026-12-16",
+  "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+  "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+  "difficulty": "Medium",
+  "topicTagsEn": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "url": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+  "urlCn": "https://leetcode.cn/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+  "branch": "daily/2026-12-16-longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+  "titleZh": "替换至多一个元素后最长非递减子数组",
+  "topicTags": [
+    "数组",
+    "动态规划"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
