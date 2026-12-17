@@ -1,0 +1,29 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "3872",
+  "date": "2026-12-17",
+  "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
+  "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+  "difficulty": "Medium",
+  "topicTagsEn": [
+    "Array",
+    "Enumeration"
+  ],
+  "url": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/",
+  "urlCn": "https://leetcode.cn/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/",
+  "branch": "daily/2026-12-17-longest-arithmetic-sequence-after-changing-at-most-one-element",
+  "titleZh": "替换最多一个元素后的最长等差子数组",
+  "topicTags": [
+    "数组",
+    "枚举"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
