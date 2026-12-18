@@ -1,0 +1,33 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "3500",
+  "date": "2026-12-18",
+  "slug": "minimum-cost-to-divide-array-into-subarrays",
+  "title": "Minimum Cost to Divide Array Into Subarrays",
+  "difficulty": "Hard",
+  "topicTagsEn": [
+    "Array",
+    "Dynamic Programming",
+    "Prefix Sum",
+    "Li Chao Tree"
+  ],
+  "url": "https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/",
+  "urlCn": "https://leetcode.cn/problems/minimum-cost-to-divide-array-into-subarrays/",
+  "branch": "daily/2026-12-18-minimum-cost-to-divide-array-into-subarrays",
+  "titleZh": "将数组分割为子数组的最小代价",
+  "topicTags": [
+    "数组",
+    "动态规划",
+    "前缀和",
+    "Li Chao Tree"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
