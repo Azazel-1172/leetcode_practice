@@ -1,0 +1,31 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "1961",
+  "date": "2026-12-19",
+  "slug": "check-if-string-is-a-prefix-of-array",
+  "title": "Check If String Is a Prefix of Array",
+  "difficulty": "Easy",
+  "topicTagsEn": [
+    "Array",
+    "Two Pointers",
+    "String"
+  ],
+  "url": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
+  "urlCn": "https://leetcode.cn/problems/check-if-string-is-a-prefix-of-array/",
+  "branch": "daily/2026-12-19-check-if-string-is-a-prefix-of-array",
+  "titleZh": "检查字符串是否为数组前缀",
+  "topicTags": [
+    "数组",
+    "双指针",
+    "字符串"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
