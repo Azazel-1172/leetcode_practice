@@ -1,0 +1,31 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "2104",
+  "date": "2026-12-20",
+  "slug": "sum-of-subarray-ranges",
+  "title": "Sum of Subarray Ranges",
+  "difficulty": "Medium",
+  "topicTagsEn": [
+    "Array",
+    "Stack",
+    "Monotonic Stack"
+  ],
+  "url": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+  "urlCn": "https://leetcode.cn/problems/sum-of-subarray-ranges/",
+  "branch": "daily/2026-12-20-sum-of-subarray-ranges",
+  "titleZh": "子数组范围和",
+  "topicTags": [
+    "栈",
+    "数组",
+    "单调栈"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
