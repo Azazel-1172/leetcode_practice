@@ -1,0 +1,29 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "2060",
+  "date": "2026-12-21",
+  "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
+  "title": "Check if an Original String Exists Given Two Encoded Strings",
+  "difficulty": "Hard",
+  "topicTagsEn": [
+    "String",
+    "Dynamic Programming"
+  ],
+  "url": "https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/",
+  "urlCn": "https://leetcode.cn/problems/check-if-an-original-string-exists-given-two-encoded-strings/",
+  "branch": "daily/2026-12-21-check-if-an-original-string-exists-given-two-encoded-strings",
+  "titleZh": "同源字符串检测",
+  "topicTags": [
+    "字符串",
+    "动态规划"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
