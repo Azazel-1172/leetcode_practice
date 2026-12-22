@@ -1,0 +1,35 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "3545",
+  "date": "2026-12-22",
+  "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+  "title": "Minimum Deletions for At Most K Distinct Characters",
+  "difficulty": "Easy",
+  "topicTagsEn": [
+    "Hash Table",
+    "String",
+    "Greedy",
+    "Sorting",
+    "Counting"
+  ],
+  "url": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/",
+  "urlCn": "https://leetcode.cn/problems/minimum-deletions-for-at-most-k-distinct-characters/",
+  "branch": "daily/2026-12-22-minimum-deletions-for-at-most-k-distinct-characters",
+  "titleZh": "不同字符数量最多为 K 时的最少删除数",
+  "topicTags": [
+    "贪心",
+    "哈希表",
+    "字符串",
+    "计数",
+    "排序"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
