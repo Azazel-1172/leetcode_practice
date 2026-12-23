@@ -1,0 +1,31 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "2262",
+  "date": "2026-12-23",
+  "slug": "total-appeal-of-a-string",
+  "title": "Total Appeal of A String",
+  "difficulty": "Hard",
+  "topicTagsEn": [
+    "Hash Table",
+    "String",
+    "Dynamic Programming"
+  ],
+  "url": "https://leetcode.com/problems/total-appeal-of-a-string/",
+  "urlCn": "https://leetcode.cn/problems/total-appeal-of-a-string/",
+  "branch": "daily/2026-12-23-total-appeal-of-a-string",
+  "titleZh": "字符串的总引力",
+  "topicTags": [
+    "哈希表",
+    "字符串",
+    "动态规划"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
