@@ -1,0 +1,29 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "319",
+  "date": "2026-12-24",
+  "slug": "bulb-switcher",
+  "title": "Bulb Switcher",
+  "difficulty": "Medium",
+  "topicTagsEn": [
+    "Math",
+    "Brainteaser"
+  ],
+  "url": "https://leetcode.com/problems/bulb-switcher/",
+  "urlCn": "https://leetcode.cn/problems/bulb-switcher/",
+  "branch": "daily/2026-12-24-bulb-switcher",
+  "titleZh": "灯泡开关",
+  "topicTags": [
+    "脑筋急转弯",
+    "数学"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
