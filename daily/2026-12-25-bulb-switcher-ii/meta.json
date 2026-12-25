@@ -1,0 +1,33 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "672",
+  "date": "2026-12-25",
+  "slug": "bulb-switcher-ii",
+  "title": "Bulb Switcher II",
+  "difficulty": "Medium",
+  "topicTagsEn": [
+    "Math",
+    "Bit Manipulation",
+    "Depth-First Search",
+    "Breadth-First Search"
+  ],
+  "url": "https://leetcode.com/problems/bulb-switcher-ii/",
+  "urlCn": "https://leetcode.cn/problems/bulb-switcher-ii/",
+  "branch": "daily/2026-12-25-bulb-switcher-ii",
+  "titleZh": "灯泡开关 Ⅱ",
+  "topicTags": [
+    "位运算",
+    "深度优先搜索",
+    "广度优先搜索",
+    "数学"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
