@@ -1,0 +1,33 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "3842",
+  "date": "2026-12-26",
+  "slug": "toggle-light-bulbs",
+  "title": "Toggle Light Bulbs",
+  "difficulty": "Easy",
+  "topicTagsEn": [
+    "Array",
+    "Hash Table",
+    "Sorting",
+    "Simulation"
+  ],
+  "url": "https://leetcode.com/problems/toggle-light-bulbs/",
+  "urlCn": "https://leetcode.cn/problems/toggle-light-bulbs/",
+  "branch": "daily/2026-12-26-toggle-light-bulbs",
+  "titleZh": "切换打开灯泡",
+  "topicTags": [
+    "数组",
+    "哈希表",
+    "排序",
+    "模拟"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
