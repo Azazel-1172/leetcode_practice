@@ -1,0 +1,31 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "3894",
+  "date": "2026-12-27",
+  "slug": "traffic-signal-color",
+  "title": "Traffic Signal Color",
+  "difficulty": "Easy",
+  "topicTagsEn": [
+    "Math",
+    "String",
+    "Simulation"
+  ],
+  "url": "https://leetcode.com/problems/traffic-signal-color/",
+  "urlCn": "https://leetcode.cn/problems/traffic-signal-color/",
+  "branch": "daily/2026-12-27-traffic-signal-color",
+  "titleZh": "交通信号灯的颜色",
+  "topicTags": [
+    "数学",
+    "字符串",
+    "模拟"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
