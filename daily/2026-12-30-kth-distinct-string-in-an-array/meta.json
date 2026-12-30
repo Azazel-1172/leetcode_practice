@@ -1,0 +1,33 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "2053",
+  "date": "2026-12-30",
+  "slug": "kth-distinct-string-in-an-array",
+  "title": "Kth Distinct String in an Array",
+  "difficulty": "Easy",
+  "topicTagsEn": [
+    "Array",
+    "Hash Table",
+    "String",
+    "Counting"
+  ],
+  "url": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
+  "urlCn": "https://leetcode.cn/problems/kth-distinct-string-in-an-array/",
+  "branch": "daily/2026-12-30-kth-distinct-string-in-an-array",
+  "titleZh": "数组中第 K 个独一无二的字符串",
+  "topicTags": [
+    "数组",
+    "哈希表",
+    "字符串",
+    "计数"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
