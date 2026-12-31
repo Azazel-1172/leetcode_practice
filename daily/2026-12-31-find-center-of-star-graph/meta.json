@@ -1,0 +1,27 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "1791",
+  "date": "2026-12-31",
+  "slug": "find-center-of-star-graph",
+  "title": "Find Center of Star Graph",
+  "difficulty": "Easy",
+  "topicTagsEn": [
+    "Graph Theory"
+  ],
+  "url": "https://leetcode.com/problems/find-center-of-star-graph/",
+  "urlCn": "https://leetcode.cn/problems/find-center-of-star-graph/",
+  "branch": "daily/2026-12-31-find-center-of-star-graph",
+  "titleZh": "找出星型图的中心节点",
+  "topicTags": [
+    "图"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
