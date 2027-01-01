@@ -1,0 +1,29 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "278",
+  "date": "2027-01-01",
+  "slug": "first-bad-version",
+  "title": "First Bad Version",
+  "difficulty": "Easy",
+  "topicTagsEn": [
+    "Binary Search",
+    "Interactive"
+  ],
+  "url": "https://leetcode.com/problems/first-bad-version/",
+  "urlCn": "https://leetcode.cn/problems/first-bad-version/",
+  "branch": "daily/2027-01-01-first-bad-version",
+  "titleZh": "第一个错误的版本",
+  "topicTags": [
+    "二分查找",
+    "交互"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
