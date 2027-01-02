@@ -1,0 +1,29 @@
+{
+  "userTags": [],
+  "status": "todo",
+  "notes": "",
+  "id": "1796",
+  "date": "2027-01-02",
+  "slug": "second-largest-digit-in-a-string",
+  "title": "Second Largest Digit in a String",
+  "difficulty": "Easy",
+  "topicTagsEn": [
+    "Hash Table",
+    "String"
+  ],
+  "url": "https://leetcode.com/problems/second-largest-digit-in-a-string/",
+  "urlCn": "https://leetcode.cn/problems/second-largest-digit-in-a-string/",
+  "branch": "daily/2027-01-02-second-largest-digit-in-a-string",
+  "titleZh": "字符串中第二大的数字",
+  "topicTags": [
+    "哈希表",
+    "字符串"
+  ],
+  "translated": true,
+  "translateSource": "leetcode.cn",
+  "langs": [
+    "typescript",
+    "cpp",
+    "javascript"
+  ]
+}
